@@ -34,12 +34,6 @@ export const menu = {
       visibleBy: ["admin", "saleperson", "assistant", "accountant", "manager"] as Role[],
     },
     {
-      title: "Inventaire",
-      url: "/pages/inventory",
-      icon: ListIcon,
-      visibleBy: ["admin", "manager"] as Role[],
-    },
-    {
       title: "Analyse",
       url: "/pages/analytics",
       icon: ChartBarIcon,
@@ -52,11 +46,12 @@ export const menu = {
       visibleBy: ["admin", "accountant", "manager"] as Role[],
     },
     {
-      title: "Personnels",
-      url: "/pages/personnals",
-      icon: UsersIcon,
-      visibleBy: ["admin", "manager", "accountant"] as Role[],
+      title: "Crédit et dépenses",
+      url: "/pages/expenses",
+      icon: BanknoteArrowDown,
+      visibleBy: ["admin", "accountant", "manager"] as Role[],
     },
+    
   ],
 
   navSecondary: [
@@ -76,6 +71,18 @@ export const menu = {
 
   documents: [
     {
+      title: "Inventaire",
+      url: "/pages/inventory",
+      icon: ListIcon,
+      visibleBy: ["admin", "manager"] as Role[],
+    },
+    {
+      title: "Personnels",
+      url: "/pages/personnals",
+      icon: UsersIcon,
+      visibleBy: ["admin", "manager", "accountant"] as Role[],
+    },
+    {
       title: "Rapports",
       url: "/pages/reports",
       icon: FileChartColumnIcon,
@@ -86,12 +93,6 @@ export const menu = {
       url: "/pages/assistance",
       icon: FileIcon,
       visibleBy: ["admin", "saleperson", "assistant", "accountant", "manager"] as Role[],
-    },
-    {
-      title: "Crédit et dépenses",
-      url: "/pages/expenses",
-      icon: BanknoteArrowDown,
-      visibleBy: ["admin", "accountant", "manager"] as Role[],
     },
   ],
 
